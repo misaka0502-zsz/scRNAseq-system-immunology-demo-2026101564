@@ -1,0 +1,5 @@
+sample_id,group,species,tissue,n_cells
+S001,control,human,PBMC,5200
+S002,control,human,PBMC,4800
+S003,disease,human,PBMC,6100
+S004,disease,human,PBMC,5700

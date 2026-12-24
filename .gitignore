@@ -1,0 +1,41 @@
+# ============================================================
+# scRNA-seq / Seurat project .gitignore
+# ============================================================
+
+# Large raw sequencing data
+data/raw/*
+!data/raw/.gitkeep
+
+# Large Seurat / single-cell objects
+*.rds
+*.h5
+*.h5seurat
+*.h5ad
+*.loom
+
+# 10X Genomics large outputs
+*.mtx
+*.mtx.gz
+barcodes.tsv.gz
+features.tsv.gz
+filtered_feature_bc_matrix/
+raw_feature_bc_matrix/
+outs/
+
+# Large result objects
+results/objects/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+.Rhistory
+.RData
+.Rproj.user/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local raw data directory
+data/raw/
