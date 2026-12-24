@@ -28,11 +28,12 @@ VlnPlot(
 dev.off()
 
 # 4. Filter low-quality cells
+# revision_1: use a stricter mitochondrial filtering threshold
 seurat_obj <- subset(
   seurat_obj,
   subset = nFeature_RNA > 200 &
     nFeature_RNA < 6000 &
-    percent.mt < 15
+    percent.mt < 10
 )
 
 # 5. Normalize data
